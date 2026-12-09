@@ -1,0 +1,6 @@
+streamlit>=1.36
+scikit-learn>=1.4
+spacy>=3.7
+openai>=1.30
+python-dotenv>=1.0
+pytest>=8.0
