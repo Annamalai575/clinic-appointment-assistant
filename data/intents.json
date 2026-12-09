@@ -1,0 +1,147 @@
+{
+  "greet": [
+    "hello",
+    "hi",
+    "good morning",
+    "hey there",
+    "good evening"
+  ],
+  "book_appointment": [
+    "I want to book an appointment",
+    "book a doctor visit",
+    "I need to see a doctor",
+    "make an appointment",
+    "schedule a consultation"
+  ],
+  "provide_specialty": [
+    "I need cardiology",
+    "the specialty is dermatology",
+    "I want an orthopaedic doctor",
+    "general medicine please"
+  ],
+  "provide_doctor": [
+    "I prefer Dr Ananya Rao",
+    "book with Dr Arjun Mehta",
+    "I want to see Dr Priya Shah"
+  ],
+  "provide_appointment_date": [
+    "on 20 December",
+    "schedule it for tomorrow",
+    "I need an appointment next Monday",
+    "the date is 2026-12-20"
+  ],
+  "provide_appointment_time": [
+    "at 10 AM",
+    "2:30 PM please",
+    "in the afternoon",
+    "I prefer 11:00"
+  ],
+  "confirm_booking": [
+    "yes confirm the booking",
+    "please book it",
+    "I confirm",
+    "go ahead and confirm"
+  ],
+  "check_availability": [
+    "is the doctor available",
+    "show available slots",
+    "check appointment availability",
+    "what slots are open"
+  ],
+  "list_specialties": [
+    "what specialties do you have",
+    "list departments",
+    "which medical specialties are available"
+  ],
+  "find_doctor": [
+    "find a cardiologist",
+    "which doctors treat skin conditions",
+    "show doctors in orthopaedics"
+  ],
+  "doctor_schedule": [
+    "what are the doctor's consultation hours",
+    "when does Dr Ananya work",
+    "show doctor schedule"
+  ],
+  "appointment_status": [
+    "check my appointment status",
+    "is my booking confirmed",
+    "look up appointment"
+  ],
+  "reschedule_appointment": [
+    "I need to reschedule my appointment",
+    "change my booking",
+    "move my appointment"
+  ],
+  "update_appointment_date": [
+    "change the date to 22 December",
+    "reschedule it for tomorrow"
+  ],
+  "update_appointment_time": [
+    "change the time to 3 PM",
+    "move it to 11:30 AM"
+  ],
+  "cancel_appointment": [
+    "cancel my appointment",
+    "I want to cancel my booking"
+  ],
+  "hospital_location": [
+    "where is the hospital",
+    "give me the hospital address",
+    "hospital location"
+  ],
+  "hospital_directions": [
+    "how do I reach the hospital",
+    "give me directions",
+    "what is the nearest landmark"
+  ],
+  "hospital_hours": [
+    "what are hospital working hours",
+    "when does the hospital open"
+  ],
+  "pharmacy_availability": [
+    "does the hospital have a pharmacy",
+    "is pharmacy available",
+    "where is the pharmacy"
+  ],
+  "pharmacy_hours": [
+    "what are pharmacy hours",
+    "when does the pharmacy close"
+  ],
+  "pharmacy_sunday_hours": [
+    "is the pharmacy open on Sunday",
+    "pharmacy Sunday timings"
+  ],
+  "family_booking": [
+    "book an appointment for my mother",
+    "I need to book for my child",
+    "appointment for my father"
+  ],
+  "appointment_requirements": [
+    "what documents should I bring",
+    "what do I need for my appointment",
+    "appointment preparation instructions"
+  ],
+  "out_of_scope": [
+    "what is the weather today",
+    "tell me about stock markets",
+    "who won the match",
+    "help me with Python code",
+    "how do I file an insurance claim"
+  ],
+  "fallback": [
+    "asdfgh",
+    "I don't understand this",
+    "random words xyz"
+  ],
+  "thanks": [
+    "thank you",
+    "thanks a lot",
+    "that helps"
+  ],
+  "goodbye": [
+    "bye",
+    "goodbye",
+    "see you later"
+  ]
+}

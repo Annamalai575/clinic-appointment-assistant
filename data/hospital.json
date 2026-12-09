@@ -1,0 +1,24 @@
+{
+  "hospital_name": "CityCare Multispeciality Clinic (Demo)",
+  "address": "No. 100, Sample Main Road, Bengaluru, Karnataka, India (demonstration address)",
+  "landmarks": [
+    "Sample Metro Station (placeholder)",
+    "Central Park (placeholder)"
+  ],
+  "directions": "Use the address above in your preferred navigation application. This is a demonstration location and must be replaced before public use.",
+  "parking": "Demo information: visitor parking availability must be confirmed with reception.",
+  "working_hours": "Monday to Saturday, 8:00 AM to 8:00 PM; Sunday, 9:00 AM to 1:00 PM (demo hours).",
+  "support_phone": "[INSERT SUPPORT NUMBER]",
+  "support_email": "[INSERT SUPPORT EMAIL]",
+  "appointment_requirements": [
+    "Bring a valid photo ID.",
+    "Bring previous prescriptions or relevant reports if available.",
+    "Arrive 15 minutes before the appointment."
+  ],
+  "pharmacy": {
+    "available": true,
+    "location": "Ground floor, near the main reception (demo information).",
+    "hours": "Monday to Saturday, 8:00 AM to 9:00 PM; Sunday, 9:00 AM to 1:00 PM (demo hours).",
+    "sunday_open": true
+  }
+}
